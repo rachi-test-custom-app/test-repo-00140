@@ -1,0 +1,1 @@
+Sample source file for bulk-load testing.
